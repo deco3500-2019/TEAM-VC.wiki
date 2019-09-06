@@ -26,7 +26,7 @@ During the one hour of observation, a total of 35 visitors noticed the exhibit a
 
 In the founding of survey of young people in New Zealand and Australia, shows that young people's ideas about related modern arts do not match their worldview. Bartlett and Kelly (2000) also indicated that young audience does not have a good view about museums or galleries, which they think it is boring, no connection, untouchable and focus on past, in contrast to their interest in current entertainment or future technology. Young people, they show they do not believe they are a part of the museum. In the survey (Mason, D., & Mccarthy, 2006) they investigated that some specific categories in art were more attractive to young people, including the most modern stuff, graffiti, the latest art or some stuff could bring to an interactive experience. In young people's view of art, interactive art included virtual art gallery tours, create more activities to engage more visitors or hold the art theme party. However, this visual art is quite different from what is recognized in today's art culture.
 
-Therefore, we hope that through our design, some young people who lack patience and appreciation can be increased their cognitive participation.
+Therefore, we hope that through our design, some young people who lack patience and appreciation can be increased their cognitive participation. And in the future, we plan to investigate more about the young people such as their aim of visiting and insights and further narrow down the user group.
 
 # Design concept
 
