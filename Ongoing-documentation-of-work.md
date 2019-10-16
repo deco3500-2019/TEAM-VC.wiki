@@ -44,6 +44,10 @@
 * Purpose: Paper prototype testing and observe participants behaviour during the test session.
 * paper prototype:
 ![Imgur](https://imgur.com/6uowiU1.jpg)
+![Imgur](https://imgur.com/jmogVKE.jpg)
+![Imgur](https://imgur.com/6nHzSlB.jpg)
+![Imgur](https://imgur.com/dDdXfn9.jpg)
+![Imgur](https://imgur.com/kfOim5t.jpg)
 * Consent Forms:
 ![Imgur](https://i.imgur.com/oUbYow1.jpg)
 ![Imgur](https://i.imgur.com/Z4Z5ICO.jpg)
