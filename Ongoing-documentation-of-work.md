@@ -42,6 +42,8 @@
 * Time: 2019/10/15
 * Participants: 7
 * Purpose: Paper prototype testing and observe participants behaviour during the test session.
+* paper prototype:
+![Imgur](https://imgur.com/6uowiU1.jpg)
 * Consent Forms:
 ![Imgur](https://i.imgur.com/oUbYow1.jpg)
 ![Imgur](https://i.imgur.com/Z4Z5ICO.jpg)
@@ -49,3 +51,5 @@
 ![Imgur](https://i.imgur.com/djn2zgM.jpg)
 ![Imgur](https://i.imgur.com/6QXDqZd.jpg)
 ![Imgur](https://i.imgur.com/E3tczdF.jpg)
+
+
