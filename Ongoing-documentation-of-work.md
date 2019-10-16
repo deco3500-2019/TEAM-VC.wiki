@@ -50,7 +50,7 @@
 ![Imgur](https://imgur.com/kfOim5t.jpg)
 * Process:
 ![Imgur](https://imgur.com/gNp0RuW.jpg)
-![Imgur](https://imgur.com/undefined.jpg)
+![Imgur](https://imgur.com/fsrJU2l.jpg)
 ![Imgur](https://imgur.com/OFrODmk.jpg)
 * Consent Forms:
 ![Imgur](https://i.imgur.com/oUbYow1.jpg)
