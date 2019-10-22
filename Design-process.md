@@ -1,2 +1,2 @@
 conference poster
-![](https://imgur.com/XcQovTi)
+![Imgur](https://imgur.com/XcQovTi.png)
