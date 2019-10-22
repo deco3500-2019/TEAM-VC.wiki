@@ -9,6 +9,8 @@
 
 [Team VC](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#team-vc)
 
+[Future Plan](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#future-plan)
+
 * Literature Review
 * User Research
 * Design Opportunity / Concept
