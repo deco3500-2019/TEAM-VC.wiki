@@ -3,6 +3,8 @@
 
 [Domain research](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#domain)
 
+[Target user](
+
 * Literature Review
 * User Research
 * Design Opportunity / Concept
