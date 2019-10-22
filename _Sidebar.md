@@ -13,19 +13,4 @@
 
 [Sore analysis](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#score-analysis)
 
-* Literature Review
-* User Research
-* Design Opportunity / Concept
-
-Potential Forms of Positive Design Intervention
-
-* Ambient Memory Space
-* Needy Robot
-* Carer Communication Cube
-* Plan of Work
-
-About the Team
-
-SCORE Analysis
-
-Design process overview
+[Reference](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#reference)
