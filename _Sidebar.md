@@ -1,9 +1,14 @@
 
 [Introduction](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#introduction)
+
 [Domain research](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#domain)
+
 [Target user](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#target-user)
+
 [Design concept](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#design-concept)
+
 [Team VC](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#team-vc)
+
 [Future Plan](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#future-plan)
 
 * Literature Review
