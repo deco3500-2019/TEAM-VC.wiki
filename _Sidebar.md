@@ -15,4 +15,4 @@ Potential Forms of Positive Design Intervention
 About the Team
 
 SCORE Analysis
-# Design process overview
+Design process overview
