@@ -11,6 +11,8 @@
 
 [Future Plan](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#future-plan)
 
+[Sore analysis](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#score-analysis)
+
 * Literature Review
 * User Research
 * Design Opportunity / Concept
