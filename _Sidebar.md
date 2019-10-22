@@ -7,7 +7,7 @@
 
 [Design concept](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#design-concept)
 
-[Team VC] (https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#team-vc)
+[Team VC](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#team-vc)
 
 * Literature Review
 * User Research
