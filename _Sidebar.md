@@ -21,4 +21,4 @@
 
 [Prototype](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#prototype)
    * [concept](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#concept)
-   * [Development](
+   * [Development](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#development)
