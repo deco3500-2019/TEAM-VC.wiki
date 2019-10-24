@@ -3,7 +3,7 @@
 
 # Prototype
 
-## concept
+## Concept
 AR museum is an augmented reality system is a creative way to tell users all aspects of Brisbane. Including but not limited to the historical development, culture effect. By using AR, an animated soldier tells visitors the fighting spirit, how and what happened in the war, how they defended their sovereignty. Some dynamic images can be displayed as well. We expect that people could learn the perspectives of Brisbane in an interactive way.
 
 ## Development 
@@ -12,7 +12,66 @@ Overall, we focused the core functionality on the implementation of AR, so there
 
 # Summery
 
+![Imgur](https://i.imgur.com/ziVMyqk.png)
+
 # Process
+Our process is based on the HCI Interaction Lifecycle Model. This is an overview of the whole process.
+**Step 1: Establishing Requirements**
+* Confirm Domain: Improve tourist’s cognition in museums
+* Contextual inquiry
+
+**Step 2: Designing Alternatives**
+* Observation
+* Interview
+
+**Step 3: Prototyping**
+* Mockup
+* Low fidelity prototype
+
+**Step 4: Evaluating**
+* Focus Group / A&B Group
+* TAM test
+* Interview
+
+**Step 5: Redesigning**
+* Evaluation
+* Change
+
+**Step 6: Prototyping II**
+* High fidelity prototype (AR functional prototype)
+
+**Step 7: Evaluating**
+* Interview
+
+### Initial Design
+
+We mainly use paper prototypes to test whether users can enhance their cognition through this diverse form of interaction. So we selected two parts of a wall of the museum and tested it.
+ 
+We simply designed the interactive interface, the main features include:
+1.	Language selection, support for multiple languages.
+2.	Process guidance, guide the visitor's visit sequence by completing tasks, and avoid traffic jams.
+3.	Scan function, scan text can appear picture or audio AR technology interaction.
+
+![Imgur](https://i.imgur.com/ETpZBai.png)
+
+But based on user feedback from the first test, we found that:
+1.	The users are impatient to visit in the order of the tasks. They prefer a free mode of visit, without restrictions.
+2.	Everyone likes the way new interactions are done, especially the way soldiers talk and interact.
+3.	Users are not sure where they can be scanned.
+ 
+
+### Second Prototype
+
+Based on the test results, we made a high fidelity prototype. Using unity we have created an AR technology interface that can be scanned with a mobile phone.
+
+![Imgur](https://i.imgur.com/SLaCeL0.png)
+ 
+Our new prototype features include:
+1.	Removed the task control guide, but added the "Scan me" logo to let the user know where to scan.
+2.	Added a manual guide to remind people that they can use mobile technology.
+3.	Mainly includes three forms of interaction: audio, pictures, models.
+
+
 
 # User testing
  
@@ -65,3 +124,11 @@ Group B P03:
 ## Analysis
 
 ## Iteration/Changes
+
+According to the feedback we received in the showcase, people are positive about this novel approach, and we have simply made some interviews to make a directional improvement analysis for future development:
+1.	The form of disorderly visits is actually better because it is not easy to cause traffic jams when using mobile phone scanning. People can stand even further.
+2.	Our "scan me" logo is not particularly obvious, people are still confused, where can show AR technology.
+3.	Our evaluation is relatively simple, and we need to conduct more professional evaluations in the future, such as heuristic evaluation.
+ 
+We believe that in these more steps, we can truly change the experience of people in the museum, so that they can enjoy the process more, enhance their cognition and enjoy the convenience brought by technology.
+
