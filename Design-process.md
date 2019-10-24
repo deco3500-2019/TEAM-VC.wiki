@@ -16,6 +16,7 @@ Overall, we focused the core functionality on the implementation of AR, so there
 
 # Process
 Our process is based on the HCI Interaction Lifecycle Model. This is an overview of the whole process.
+
 **Step 1: Establishing Requirements**
 * Confirm Domain: Improve tourist’s cognition in museums
 * Contextual inquiry
@@ -64,14 +65,14 @@ But based on user feedback from the first test, we found that:
 
 Based on the test results, we made a high fidelity prototype. Using unity we have created an AR technology interface that can be scanned with a mobile phone.
 
-![Imgur](https://i.imgur.com/SLaCeL0.png)
+
  
 Our new prototype features include:
 1.	Removed the task control guide, but added the "Scan me" logo to let the user know where to scan.
 2.	Added a manual guide to remind people that they can use mobile technology.
 3.	Mainly includes three forms of interaction: audio, pictures, models.
 
-
+![Imgur](https://i.imgur.com/SLaCeL0.png)
 
 # User testing
  
