@@ -18,3 +18,5 @@
 ## Design process
 
 [Conference poster](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#conference-poster)
+
+[Prototype](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#prototype)
