@@ -153,7 +153,7 @@ Result of TAM:
 ![Imgur](https://imgur.com/JLsMDFv.jpg)
 ![Imgur](https://imgur.com/rAUqnkl.jpg)
 In the group B test, we asked participants to fill in the TAM form after using the system.
-The average result is more than three points, which indicates that the users generally approve our system. The lowest one was the attitude group. Participants were all divided into three points in terms of whether they liked the interface design or not. According to the results of discrete values, the participants mostly scored three points, which means that the interface design affects people's attitude to this system, we will make some changes in the interface design, in an interview with the corresponding problem, we know that some participants felt that exhibits the background colour of the fainter, this answer indicates that visitors would prefer bright colours, so in the following we consider in the design of it.
+The average result is more than three points, which indicates that the users generally approve our system. The lowest one was the attitude group. Participants were all divided into three points in terms of whether they liked the interface design or not. According to the results of discrete values, the participants mostly scored three points, which means that the interface design affects people's attitude to this system, we will make some changes in the interface design, in an interview with the corresponding problem, we know that some participants felt that exhibits the background colour of the fainter, this answer indicates that visitors would prefer bright coloursSo we took that into account in our subsequent design.
 
 ## Iteration/Changes
 
