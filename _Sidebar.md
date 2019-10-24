@@ -25,6 +25,8 @@
 
 [Summary](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#summery)
 
+[Process](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#process)
+
 [User testing](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#user-testing)
 
    * [Questions](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#here-are-the-questions-we-asked)
