@@ -15,6 +15,7 @@ Overall, we focused the core functionality on the implementation of AR, so there
 * Location: 209 building 78
 
 * Time: 15/10/2019
+
 Our paper prototype tested two parts of the space, one is about the Physical environment of  Brisbane, anther one is different aspects of Brisbane history. We invited six participants to split into two groups. Group A is simulating a scene in a museum, reading about the text on a display board, and group B is participating in our prototype simulation using AR. After the testing, we asked them nine questions and out of five questions need to be rated from 1 to 5.
 
 ## Here are the questions we asked
