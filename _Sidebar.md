@@ -23,7 +23,7 @@
    * [concept](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#concept)
    * [Development](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#development)
 
-[Summary](
+[Summary](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#summery)
 
 [User testing](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#user-testing)
 
