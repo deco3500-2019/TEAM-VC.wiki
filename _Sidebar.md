@@ -1,4 +1,4 @@
-# Proposal
+##  Proposal
 
 [Introduction](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#introduction)
 
@@ -15,3 +15,4 @@
 [Sore analysis](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#score-analysis)
 
 [Reference](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#reference)
+## Design process
