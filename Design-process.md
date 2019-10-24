@@ -12,9 +12,10 @@ Overall, we focused the core functionality on the implementation of AR, so there
 
 # Summery
 
-![Imgur](https://i.imgur.com/ziVMyqk.png)
+
 
 # Process
+![Imgur](https://i.imgur.com/ziVMyqk.png)
 Our process is based on the HCI Interaction Lifecycle Model. This is an overview of the whole process.
 
 **Step 1: Establishing Requirements**
