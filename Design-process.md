@@ -124,6 +124,34 @@ Group B P03:
 * AR and VR is a good way to build the bridge between people and exhibition
 
 ## Analysis
+Analysis of Survey
+The average score for both groups was 16 for group A and 20 for group B. As indicated, people rated the system using in group B more highly.
+In the group A test, all participants mentioned that the text was too long and said they did not read all the text. And it's easy to lose interest. Participants said they were more likely to read moving pictures or video. In group B, the virtual soldier was the favorite of some participants, but one felt the introduction was too long, indicating that people's acceptance of speech was also limited. But all participants expressed their approval of the combination of AR technology and presentation content. They think it does increase the appeal of the exhibition and give them a desire to continue exploring the content. But most of the participants said they preferred to see the content as they wished, rather than being required to see it first or last. Therefore, in the design, we have removed the priority of specified tasks.
+
+Analysis of TAM
+Perceived usefulness(PU)
+Attitude(ATT)
+perceived ease of use(PEOU)
+intention to use(ITO)
+
+PU1	Overall, I find functionalities of the system is useful.
+PEOU1	Learning to use the system is easy for me.
+PEOU2	Overall, it is easy to understand the function.
+ATT1	It is desirable to use the system.
+ATT2	I think it is good for me to use the system.
+ATT3	Overall, my attitude towards the system is favorable.
+ATT4	How do you like the system interface design?
+PEOU3	Could you realize the words of the system?
+PU1	Is our system might help you reduce the time spending on realizing?
+PU2	It is easy to use the system to accomplish my need.
+ITO1	I will use the system on a regular basis in the future.
+ITO2	I will use the system in the future.
+ITO3	I will recommend others to use the system.
+Result of TAM:
+![Imgur](https://imgur.com/JLsMDFv.jpg)
+![Imgur](https://imgur.com/rAUqnkl.jpg)
+In the group B test, we asked participants to fill in the TAM form after using the system.
+The average result is more than three points, which indicates that the users generally approve our system. The lowest one was the attitude group. Participants were all divided into three points in terms of whether they liked the interface design or not. According to the results of discrete values, the participants mostly scored three points, which means that the interface design affects people's attitude to this system, we will make some changes in the interface design, in an interview with the corresponding problem, we know that some participants felt that exhibits the background color of the fainter, this answer indicates that visitors would prefer bright colors, so in the following we consider in the design of it.
 
 ## Iteration/Changes
 
