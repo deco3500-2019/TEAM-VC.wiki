@@ -16,4 +16,5 @@
 
 [Reference](https://github.com/deco3500-2019/TEAM-VC/wiki/Proposal#reference)
 ## Design process
-[Conference poster](
+
+[Conference poster](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#conference-poster)
