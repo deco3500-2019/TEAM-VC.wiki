@@ -129,6 +129,7 @@ The average score for both groups was 16 for group A and 20 for group B. As indi
 In the group A test, all participants mentioned that the text was too long and said they did not read all the text. And it's easy to lose interest. Participants said they were more likely to read moving pictures or video. In group B, the virtual soldier was the favourite of some participants, but one felt the introduction was too long, indicating that people's acceptance of speech was also limited. But all participants expressed their approval of the combination of AR technology and presentation content. They think it does increase the appeal of the exhibition and give them a desire to continue exploring the content. But most of the participants said they preferred to see the content as they wished, rather than being required to see it first or last. Therefore, in the design, we have removed the priority of specified tasks.
 
 Analysis of TAM
+
 Perceived usefulness(PU)
 Attitude(ATT)
 perceived ease of use(PEOU)
@@ -147,6 +148,7 @@ PU2	It is easy to use the system to accomplish my need.
 ITO1	I will use the system on a regular basis in the future.
 ITO2	I will use the system in the future.
 ITO3	I will recommend others to use the system.
+
 Result of TAM:
 ![Imgur](https://imgur.com/JLsMDFv.jpg)
 ![Imgur](https://imgur.com/rAUqnkl.jpg)
