@@ -11,8 +11,8 @@ The prototype has been implemented with the primary function. After the paper pr
 Overall, we focused the core functionality on the implementation of AR, so there is one iterative process. The paper prototype was created for user testing, based on the feedback from users, we developed Hi-fidelity prototype in Figma and unity for the AR part.
 
 # Summery
-
-
+Existing museums display exhibits in a bland way that causes visitors to get bored during the visit and lose interest in further exploration along the long route. This will lead to a decline in visitor cognitive engagement. So it's important to find a compelling way to tell a better story. In order to better convey meaningful educational content to the audience, the contents of the five features should be properly considered, and the way of communication should also be fully considered. "Research has shown that people usually go to the museum is respect, social, amateur and instructive. Because of the richness and diversity of people's cultural life, museums have become important places for people to relax. In social science research, cognitive engagement refers to the depth and pleasure of people's participation in the learning process. This can be summed up as attention, pleasure and curiosity. Because this theory is very applicable to the museum environment. Therefore, we will pay attention to these factors in the design process. Immersive experiences enhance people's perception of entertainment and increase their perceptual awareness. For museum-based design, to meet people's entertainment needs and curiosity and ensure the authenticity and reliability of the content at the same time, can optimize the user's visit experience and purpose.
+Through this project, we hope to enhance the user experience when visiting the museum and increase the cognitive engagement of visitors when visiting the exhibits.
 
 # Process
 ![Imgur](https://i.imgur.com/ziVMyqk.png)
