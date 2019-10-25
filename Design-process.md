@@ -178,3 +178,8 @@ We believe that in these more steps, we can truly change the experience of peopl
 
 ## Team VC
 Team allocation of tasks
+Wenhui, Bu - Contextual inquiry research, Initial Design，User testing
+Yi, LU – Contextual inquiry research, Initial Design, Digital prototype coding/build
+Tiantian, Bao - Contextual inquiry research , Initial Design, User testing
+Summer, Yang - Contextual inquiry research, Initial Design, User testing
+
