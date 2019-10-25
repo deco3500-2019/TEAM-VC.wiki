@@ -4,15 +4,27 @@
 # Prototype
 
 ## Concept
-AR museum is an augmented reality system is a creative way to tell users all aspects of Brisbane. Including but not limited to the historical development, culture effect. By using AR, an animated soldier tells visitors the fighting spirit, how and what happened in the war, how they defended their sovereignty. Some dynamic images can be displayed, as well. We expect that people could learn the perspectives of Brisbane in an interactive way.
+AR museum is an augmented reality system that helps different background visitors to better understand the content of "Perspectives of Brisbane" in Museum of Brisbane. By using AR technology, the system will create an immersive cognitive environment (such as an animated soldier tells visitors the fighting spirit, how and what happened in the war, how they defended their sovereignty). In addition, this system can provide different language explain services which could reduce the negative impact of language barriers on the visitor's visit process.
 
 ## Development 
-The prototype has been implemented with the primary function. After the paper prototype testing, we designed the interface of the application, including the welcome page, language setting page and AR using page.
-Overall, we focused the core functionality on the implementation of AR, so there is one iterative process. The paper prototype was created for user testing, based on the feedback from users, we developed Hi-fidelity prototype in Figma and unity for the AR part.
+In this development process, we conducted a total of user testing and iteration.
 
+First, we used the paper prototype (low-fidelity prototype) to designed the layout and the main functions of the application such as multi-language services and corresponding events through the AR recognition image system. Then, we conducted a user test by combining the body-storming and paper prototype and invited a total of 7 participants. At the same time, we paid attention to the behavior of the user during use and the problems that may occur. We then further optimized and iterated the existing design with quantitative and qualitative data collected in the user test.
+
+**Iteration:**
+* Add a marker at the system target image to remind the user to use the system for AR recognition.
+
+* Simplify the user interface to reduce the cognitive load that users may have during use.
+
+* Shorten the time of the corresponding event to avoid user experience degradation due to fatigue
+
+* Adjust the size of the corresponding virtual object to control the distance between the user and the exhibit.
 # Summery
-Existing museums display exhibits in a bland way that causes visitors to get bored during the visit and lose interest in further exploration along the long route. This will lead to a decline in visitor cognitive engagement. So it's essential to find a compelling way to tell a better story. In order to better convey meaningful educational content to the audience, the contents of the five features should be appropriately considered, and the way of communication should also be fully considered. "Research has shown that people usually go to the museum is respect, social, amateur and instructive. Because of the richness and diversity of people's cultural life, museums have become famous places for people to relax. In social science research, cognitive engagement refers to the depth and pleasure of people's participation in the learning process. This can be summed up as attention, pleasure and curiosity. Because this theory is very applicable to the museum environment. Therefore, we will pay attention to these factors in the design process. Immersive experiences enhance people's perception of entertainment and increase their perceptual awareness. For museum-based design, to meet people's entertainment needs and curiosity and ensure the authenticity and reliability of the content at the same time, can optimise the user's visit experience and purpose.
-Through this project, we hope to enhance the user experience when visiting the museum and increase the cognitive engagement of visitors when visiting the exhibits.
+The exhibit "Perspectives of Brisbane" at the Museum of Brisbane is a combination of text and images to show the history of Brisbane's city, which is divided into eight sections. However, for most visitors and some foreigners with language barriers, a large number of textual introductions may cause difficulties in their cognitive process and reduce the experience of visiting. Therefore, for this exhibition we hope to be able to alleviate this problem through our design.
+
+We conducted a large number of surveys before the design, including observations and interviews for visitors to the "Perspectives of Brisbane" exhibition, as well as academic research in this field and explore the technology to enhance the museum visiting experience. Then we decided to develop an AR Guide application.  
+
+In order to better alleviate the difficulties of understanding the exhibition contents and improve museum visiting experience, we optimized and iterated our system according to collected data. While ensuring the authenticity and reliability of the content, it also meets the entertainment needs and curiosity of the target users, which also helps to enhance the user's cognitive participation during the visit and help them better understand the exhibit content.
 
 # Process
 ![Imgur](https://i.imgur.com/ziVMyqk.png)
@@ -81,7 +93,7 @@ Our new prototype features include:
 
 * Time: 15/10/2019
 
-Our paper prototype tested two parts of the space, and one, one is about the Physical environment of  Brisbane, anther one is different aspects of Brisbane history. We invited six participants to split into two groups. Group A is simulating a scene in a museum, reading about the text on a display board, and group B is participating in our prototype simulation using AR. After the testing, we asked them nine questions and out of five questions need to be rated from 1 to 5.
+Our paper prototype tested two parts of the space, and one, is about the Physical environment of  Brisbane, anther one is different aspects of Brisbane history. We invited six participants to split into two groups. Group A is simulating a scene in a museum, reading about the text on a display board, and group B is participating in our prototype simulation using AR. After the testing, we asked them nine questions and out of five questions need to be rated from 1 to 5.
 
 ## Here are the questions we asked
 
@@ -91,7 +103,7 @@ Do you think you can read all the descriptions？（if in the museum）
 Easy to understand degree 1-5
 Do you find this attractive 1-5
 In what order do you visit?
-Did you feel organised during the tour? From 1 to 5
+Did you feel organized during the tour? From 1 to 5
 Did you like it during the tour? 
 Which interactive way do you like best?
 
@@ -113,7 +125,7 @@ Group A P03:
 
 Group B P01:
 * It attractive for him
-* The soldier can introduce the history of Brisbane in AR is the favourite part.
+* The soldier can introduce the history of Brisbane in AR is the favorite part.
 
 Group B P02:
 * form still needs to be improved, AR voice is best combined with pictures.
@@ -126,7 +138,7 @@ Group B P03:
 ## Analysis
 Analysis of Survey
 The average score for both groups was 16 for group A and 20 for group B. As indicated, people rated the system using in group B more highly.
-In the group A test, all participants mentioned that the text was too long and said they did not read all the text. And it's easy to lose interest. Participants said they were more likely to read moving pictures or video. In group B, the virtual soldier was the favourite of some participants, but one felt the introduction was too long, indicating that people's acceptance of speech was also limited. But all participants expressed their approval of the combination of AR technology and presentation content. They think it does increase the appeal of the exhibition and give them a desire to continue exploring the content. But most of the participants said they preferred to see the content as they wished, rather than being required to see it first or last. Therefore, in the design, we have removed the priority of specified tasks.
+In the group A test, all participants mentioned that the text was too long and said they did not read all the text. And it's easy to lose interest. Participants said they were more likely to read moving pictures or video. In group B, the virtual soldier was the favorite of some participants, but one felt the introduction was too long, indicating that people's acceptance of speech was also limited. But all participants expressed their approval of the combination of AR technology and presentation content. They think it does increase the appeal of the exhibition and give them a desire to continue exploring the content. But most of the participants said they preferred to see the content as they wished, rather than being required to see it first or last. Therefore, in the design, we have removed the priority of specified tasks.
 
 Analysis of TAM
 
@@ -140,11 +152,11 @@ PEOU1	Learning to use the system is easy for me.
 PEOU2	Overall, it is easy to understand the function.
 ATT1	It is desirable to use the system.
 ATT2	I think it is good for me to use the system.
-ATT3	Overall, my attitude towards the system is favourable.
+ATT3	Overall, my attitude towards the system is favorable.
 ATT4	How do you like the system interface design?
-PEOU3	Could you realise the words of the system?
-PU1	Is our system might help you reduce the time spending on realising?
-PU2	It is easy to use the system to accomplish my need.
+PEOU3	Could you realize the words of the system?
+PU1	Is our system might help you reduce the time spending on realizing?
+PU2	It is easy to use the system to accomplish my needs.
 ITO1	I will use the system on a regular basis in the future.
 ITO2	I will use the system in the future.
 ITO3	I will recommend others to use the system.
@@ -153,7 +165,7 @@ Result of TAM:
 ![Imgur](https://imgur.com/JLsMDFv.jpg)
 ![Imgur](https://imgur.com/rAUqnkl.jpg)
 In the group B test, we asked participants to fill in the TAM form after using the system.
-The average result is more than three points, which indicates that the users generally approve our system. The lowest one was the attitude group. Participants were all divided into three points in terms of whether they liked the interface design or not. According to the results of discrete values, the participants mostly scored three points, which means that the interface design affects people's attitude to this system, we will make some changes in the interface design, in an interview with the corresponding problem, we know that some participants felt that exhibits the background colour of the fainter, this answer indicates that visitors would prefer bright coloursSo we took that into account in our subsequent design.
+The average result is more than three points, which indicates that the users generally approve our system. The lowest one was the attitude group. Participants were all divided into three points in terms of whether they liked the interface design or not. According to the results of discrete values, the participants mostly scored three points, which means that the interface design affects people's attitude to this system, we will make some changes in the interface design, in an interview with the corresponding problem, we know that some participants felt that exhibits the background color of the fainter, this answer indicates that visitors would prefer bright coloursSo we took that into account in our subsequent design.
 
 ## Iteration/Changes
 
