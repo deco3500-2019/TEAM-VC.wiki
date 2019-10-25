@@ -35,3 +35,5 @@
    * [Results](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#results)
    * [Analysis](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#analysis)
    * [Iteration&Changes](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#iterationchanges)
+
+[Team VC](https://github.com/deco3500-2019/TEAM-VC/wiki/Design-process#team-vc)
