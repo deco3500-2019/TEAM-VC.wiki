@@ -175,3 +175,6 @@ According to the feedback we received in the showcase, people are positive about
 3.	Our evaluation is relatively simple, and we need to conduct more professional evaluations in the future, such as heuristic evaluation.
  
 We believe that in these more steps, we can truly change the experience of people in the museum, so that they can enjoy the process more, enhance their cognition and enjoy the convenience brought by technology.
+
+## Team VC
+Team allocation of tasks
